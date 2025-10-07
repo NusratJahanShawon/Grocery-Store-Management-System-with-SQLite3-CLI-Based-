@@ -1,0 +1,22 @@
+# Grocery Store Management System Requirements
+# This system uses only Python standard library modules
+
+# Core Python modules used:
+# - sqlite3 (built-in database)
+# - hashlib (built-in password hashing)
+# - datetime (built-in date/time handling)
+# - os (built-in file system operations)
+
+# No external dependencies required!
+# Python 3.6+ recommended for f-string support
+
+# Installation:
+# 1. Ensure Python 3.6+ is installed
+# 2. No additional packages needed
+# 3. Run: python main.py
+
+# System Requirements:
+# - Python 3.6 or higher
+# - Operating System: Windows, macOS, or Linux
+# - Storage: Minimal (SQLite database)
+# - Dependencies: None (uses only Python standard library)
